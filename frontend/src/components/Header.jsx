@@ -1,12 +1,22 @@
 import { Navbar, Nav, Container } from 'react-bootstrap'
 import { FaShoppingCart, FaUser } from 'react-icons/fa'
+import logo from '../assets/logo.png'
 
 const Header = () => {
   return (
     <header>
       <Navbar bg='dark' variant='dark' expand='lg' collapseOnSelect>
         <Container>
-          <Navbar.Brand href='/'>Dare2Create</Navbar.Brand>
+          <Navbar.Brand href='/'>
+            <img
+              src={logo}
+              alt='Dare2Create'
+              width='60'
+              height='60'
+              className='d-inline-block align-top me-2'
+            />
+            Dare2Create
+          </Navbar.Brand>
           <Navbar.Toggle aria-controls='basic-navbar-nav' />
           <Navbar.Collapse id='basic-navbar-nav'>
             <Nav className='ms-auto'>
