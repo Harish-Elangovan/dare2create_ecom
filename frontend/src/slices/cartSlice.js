@@ -45,6 +45,11 @@ const cartSlice = createSlice({
       localStorage.setItem('cart', JSON.stringify(state))
     },
 
+    clearCartItems: (state, action) => {
+      state.cartItems = []
+      localStorage.setItem('cart', JSON.stringify(state))
+    },
+
     removeFromCart: (state, action) => {
       // Filter out the item to remove from the cart
       state.cartItems = state.cartItems.filter((x) => x._id !== action.payload)
@@ -60,6 +65,7 @@ export const {
   removeFromCart,
   saveShippingAddress,
   savePaymentMethod,
+  clearCartItems,
 } = cartSlice.actions
 
 export default cartSlice.reducer
