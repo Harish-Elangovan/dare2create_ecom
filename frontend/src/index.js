@@ -9,6 +9,8 @@ import {
 import PrivateRoute from './components/PrivateRoutes'
 import HomeScreen from './screens/HomeScreen'
 import ProductScreen from './screens/ProductScreen'
+import AdminRoute from './components/AdminRoute'
+import OrderListScreen from './screens/OrderListScreen'
 import CartScreen from './screens/CartScreen'
 import LoginScreen from './screens/LoginScreen'
 import RegisterScreen from './screens/RegisterScreen'
@@ -41,6 +43,10 @@ const router = createBrowserRouter(
         <Route path='/placeorder' element={<PlaceOrderScreen />} />
         <Route path='/order/:id' element={<OrderScreen />} />
         <Route path='/profile' element={<ProfileScreen />} />
+        {/* Admin users */}
+        <Route path='' element={<AdminRoute />}>
+          <Route path='/admin/orderlist' element={<OrderListScreen />} />
+        </Route>
       </Route>
     </Route>,
   ),
